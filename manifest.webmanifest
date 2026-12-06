@@ -1,0 +1,19 @@
+{
+  "name": "Hinário nº 5 em Fingerstyle · Fingerstyle CCB",
+  "short_name": "Fingerstyle CCB",
+  "description": "Hinário nº 5 em fingerstyle para violão solo: tablatura e diagramas de acordes. Compre cada hino por R$ 1,00 ou o hinário completo.",
+  "id": "./",
+  "start_url": "./?utm_source=twa",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "pt-BR",
+  "background_color": "#0a0c22",
+  "theme_color": "#0a0c22",
+  "categories": ["music", "shopping", "education"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
